@@ -21,8 +21,6 @@ outer.zip
 | BZip2 TAR | `.tar.bz2`, `.tbz2` |
 | XZ TAR | `.tar.xz`, `.txz` |
 
-全部使用 **Python 标准库**，零额外依赖。
-
 ## 安装
 
 需要 Python 3.12+ 和 [UV](https://docs.astral.sh/uv/)：
@@ -31,8 +29,6 @@ outer.zip
 git clone <repo-url> && cd unnnpack-tool
 uv sync
 ```
-
-> 全部依赖都在标准库内，`uv sync` 只是确认环境。
 
 ## 使用方式
 
@@ -90,9 +86,3 @@ $ uv run unnnpack mystery.zip --dry-run
 
 🏁 共 3 层嵌套（dry-run 模式，未实际解包）
 ```
-
-## 限制
-
-- 加密 ZIP：会提示输入密码；加密的 tar 格式不支持
-- 混合格式可正常处理（zip 套 tar.gz 套 zip 完全没问题）
-- 仅通过扩展名判断文件类型，不支持检测无扩展名的压缩包
