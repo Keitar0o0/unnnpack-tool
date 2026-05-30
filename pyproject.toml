@@ -1,0 +1,10 @@
+[project]
+name = "unnnpack-tool"
+version = "0.1.0"
+description = "一键解开 N 层嵌套的压缩包（外层内部仅有一个压缩包，反复嵌套）"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+unnnpack = "unnnpack:main"
