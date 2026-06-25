@@ -50,7 +50,7 @@ uv run unnnpack outer.zip -k
 
 ### 方式 2：拖拽（Windows）
 
-直接把压缩包文件 **拖到 `unnnpack_drop.bat` 图标上**，即可自动解包。
+直接把压缩包文件**拖到 `unnnpack_drop.bat` 图标上**，即可自动解包。
 
 ### 输出
 
